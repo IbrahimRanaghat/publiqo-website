@@ -1,4 +1,4 @@
-/* Publiqo Interactive Scripts */
+/* brandyourimage Interactive Scripts */
 document.addEventListener('DOMContentLoaded', () => {
   // 1. Mobile Navigation Toggle
   const mobileMenuBtn = document.getElementById('mobileMenuBtn');
@@ -159,7 +159,7 @@ document.addEventListener('DOMContentLoaded', () => {
         return;
       }
 
-      formFeedback.textContent = `Thank you, ${name}! Your inquiry has been received by the Publiqo consulting team.`;
+      formFeedback.textContent = `Thank you, ${name}! Your inquiry has been received by the brandyourimage consulting team.`;
       formFeedback.className = 'form-feedback is-success';
       contactForm.reset();
     });

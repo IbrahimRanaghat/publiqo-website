@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Publiqo — 720° Strategic Consulting & Brand Communications
+   brandyourimage — 720° Strategic Consulting & Brand Communications
    ========================================================================== */
 :root {
   --brand-orange: #0EA5E9;
@@ -152,6 +152,20 @@ img {
   display: inline-flex;
   align-items: center;
   gap: 10px;
+}
+
+.brand-logo__img {
+  height: 60px;
+  width: auto;
+  object-fit: contain;
+  border-radius: 6px;
+}
+
+.drawer-logo__img {
+  height: 66px;
+  width: auto;
+  object-fit: contain;
+  border-radius: 6px;
 }
 
 .brand-logo__text {
